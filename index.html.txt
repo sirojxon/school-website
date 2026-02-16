@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maktab Rasmiy Sayti</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Header -->
+<header>
+    <div class="logo">Digital Academy</div>
+    <nav>
+        <a href="#home">Bosh sahifa</a>
+        <a href="#about">Maktab haqida</a>
+        <a href="#services">Bo‘limlar</a>
+        <a href="#contact">Bog‘lanish</a>
+    </nav>
+</header>
+
+<!-- Bosh sahifa -->
+<section id="home" class="hero">
+    <h1>Xush kelibsiz!</h1>
+    <p>Maktabimiz va Ta’lim Vazirligi bilan bog‘liq rasmiy ma’lumotlar</p>
+</section>
+
+<!-- Maktab haqida -->
+<section id="about" class="section light">
+    <h2>Maktabimiz haqida</h2>
+    <p>Maktab tarixi, vazifalari va yutuqlari haqida qisqacha ma’lumot.</p>
+</section>
+
+<!-- Bo‘limlar / Xizmatlar -->
+<section id="services" class="section">
+    <h2>Bo‘limlar</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>Ta’lim bo‘limi</h3>
+            <p>O‘quv dasturi, fanlar va dars jadvali.</p>
+        </div>
+        <div class="card">
+            <h3>Ma’naviyat bo‘limi</h3>
+            <p>Tarbiya va ijtimoiy tadbirlar haqida ma’lumot.</p>
+        </div>
+        <div class="card">
+            <h3>Ma’muriyat</h3>
+            <p>Rəhbariyat, o‘qituvchilar va mas’ul xodimlar.</p>
+        </div>
+    </div>
+</section>
+
+<!-- Bog‘lanish -->
+<section id="contact" class="section light">
+    <h2>Bog‘lanish</h2>
+    <form>
+        <input type="text" placeholder="Sirojiddin" required>
+        <input type="email" placeholder="@dusha.xuligana.00@gmail.com" required>
+        <textarea placeholder="Xabaringiz" required></textarea>
+        <button type="submit">Yuborish</button>
+        <button phone="phone number" placeholder="90 312 26 99" required>
+    </form>
+</section>
+
+<!-- Footer -->
+<footer>
+    <p>© 2026 Maktab Nomi | Barcha huquqlar himoyalangan</p>
+</footer>
+
+</body>
+</html>
